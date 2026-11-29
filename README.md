@@ -38,10 +38,10 @@ The versions of the tools in `composer.json` are `*`: after the install, `init.s
 
 The README of the new package starts below the line: `init.sh` removes everything above it.
 
-[tpl-pipeline-main-badge]: https://gitlab.com/zairakai/templates/php-packages/badges/main/pipeline.svg?ignore_skipped=true&key_text=Main
-[tpl-pipeline-main-link]: https://gitlab.com/zairakai/templates/php-packages/-/commits/main
-[tpl-pipeline-develop-badge]: https://gitlab.com/zairakai/templates/php-packages/badges/develop/pipeline.svg?ignore_skipped=true&key_text=Develop
-[tpl-pipeline-develop-link]: https://gitlab.com/zairakai/templates/php-packages/-/commits/develop
+[tpl-pipeline-main-badge]: https://gitlab.com/zairakai/templates/php-package/badges/main/pipeline.svg?ignore_skipped=true&key_text=Main
+[tpl-pipeline-main-link]: https://gitlab.com/zairakai/templates/php-package/-/commits/main
+[tpl-pipeline-develop-badge]: https://gitlab.com/zairakai/templates/php-package/badges/develop/pipeline.svg?ignore_skipped=true&key_text=Develop
+[tpl-pipeline-develop-link]: https://gitlab.com/zairakai/templates/php-package/-/commits/develop
 [gitignore-standard]: https://gitlab.com/zairakai/handbook/-/blob/main/standards/gitignore.md
 
 ---
