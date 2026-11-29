@@ -1,43 +1,123 @@
-# ======================
-# DEPENDENCIES
-# ======================
-/vendor
-/node_modules
-
-# ======================
-# BUILD & ARTIFACTS
-# ======================
-/build
-/storage
-
-# ======================
-# TEST / CACHE
-# ======================
-.phpunit.cache
-.phpunit.result.cache
-/coverage
-
-# ======================
-# IDE / EDITORS
-# ======================
+# JetBrains (PhpStorm, WebStorm)
+# ----------------
 .idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code and derivatives
+# ----------------
 .vscode/
+.history/
+
+# Other editors
+# ----------------
+.fleet/
+.zed/
+.vs/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+nbproject/
+*.swp
+*.swo
+*~
+
+# AI assistants
+# ----------------
+# Personal instruction files: not published (the KB repositories force them with exceptions)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+*.local.md
+.claude/settings.local.json
+.aider*
+.cursor/
+.windsurf/
+.continue/
+.codex/
+.gemini/
+
+# Editor and IDE files of the project
+# ----------------
 .phpstorm.meta.php
 .phpactor.json
 
-# ======================
-# OS FILES
-# ======================
-.DS_Store
-Thumbs.db
+# Dependencies
+# ----------------
+/vendor
+/node_modules
+.npm/
 
-# ======================
-# TEMP / LOGS
-# ======================
+# Build output
+# ----------------
+/build
+/docs
+
+# Laravel runtime
+# ----------------
+/storage
+/bootstrap/cache
+
+# Tests and coverage
+# ----------------
+.phpunit.cache
+.phpunit.result.cache
+/coverage
+clover.xml
+junit.xml
+*.lcov
+
+# Caches
+# ----------------
+.cache/
+.php-cs-fixer.cache
+.phpstan.cache
+.rector.cache
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# Logs
+# ----------------
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Dev Tools - Generated temporary files
+# Environment and secrets
+# ----------------
+.env
+.env.*
+!.env.example
+auth.json
+*.local
+
+# Temporary and backup files
+# ----------------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+/tmp/
+
+# Dev tools
+# ----------------
+# Generated temporary files
 .*.tmp.*
+# Backups that zairakai/laravel-dev-tools makes before it overwrites a file
+/.dev-tools-backup/
 
-# Dev Tools - Published configs (optional, uncomment to ignore)
-# config/dev-tools/
+# Operating system
+# ----------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
