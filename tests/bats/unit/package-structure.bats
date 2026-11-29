@@ -17,10 +17,6 @@ teardown() {
 # composer.json
 # ================
 
-@test "composer.json exists" {
-  assert_file_exists "${PROJECT_ROOT}/composer.json"
-}
-
 @test "composer.json has library type" {
   assert_file_contains "${PROJECT_ROOT}/composer.json" '"type": "library"'
 }

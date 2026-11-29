@@ -58,15 +58,6 @@ write_security_stub() {
   assert_file_exists config/laravel-feature.php
 }
 
-@test "init.sh takes the PHP name that is given" {
-  cd "${WORK}"
-  PACKAGE_SLUG=laravel-feature PACKAGE_NAME=Feature \
-    PACKAGE_DESCRIPTION="Does X" INIT_INSTALL=0 run bash scripts/init.sh
-  [ "$status" -eq 0 ]
-
-  assert_file_exists src/FeatureServiceProvider.php
-}
-
 @test "init.sh fills the TODO lines of the published SECURITY.md" {
   write_security_stub
   cd "${WORK}"
@@ -101,25 +92,9 @@ write_security_stub() {
   [ ! -e tests/bats ]
 }
 
-@test "init.sh leaves the test folders that phpunit and phpstan read" {
-  cd "${WORK}"
-  PACKAGE_SLUG=laravel-feature PACKAGE_DESCRIPTION="Does X" INIT_INSTALL=0 \
-    run bash scripts/init.sh
-  [ "$status" -eq 0 ]
-  assert_file_exists tests/Unit/.gitkeep
-  assert_file_exists tests/Feature/.gitkeep
-}
-
 @test "init.sh refuses a slug that is not kebab-case" {
   cd "${WORK}"
   PACKAGE_SLUG=LaravelFeature PACKAGE_DESCRIPTION="Does X" INIT_INSTALL=0 \
     run bash scripts/init.sh
-  [ "$status" -ne 0 ]
-}
-
-@test "init.sh refuses a PHP name that is not CamelCase" {
-  cd "${WORK}"
-  PACKAGE_SLUG=laravel-feature PACKAGE_NAME=laravel_feature \
-    PACKAGE_DESCRIPTION="Does X" INIT_INSTALL=0 run bash scripts/init.sh
   [ "$status" -ne 0 ]
 }

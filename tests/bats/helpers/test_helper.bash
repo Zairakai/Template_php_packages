@@ -34,7 +34,7 @@ assert_file_contains() {
   local file="$1"
   local needle="$2"
 
-  if ! grep -q "$needle" "$file"; then
+  if ! grep -qF -- "$needle" "$file"; then
     echo "ASSERTION FAILED: '$file' does not contain: $needle" >&2
     return 1
   fi
